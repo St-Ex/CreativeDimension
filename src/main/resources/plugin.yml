@@ -1,0 +1,20 @@
+name: CreativeDimension
+version: "${version}"
+main: com.creativedim.CreativeDimensionPlugin
+api-version: "1.21"
+description: A fully isolated creative dimension with zero item leak.
+authors: [SaintEx]
+
+commands:
+  creativedim:
+    description: Toggle between the creative dimension and your previous location.
+    aliases: [cd]
+    usage: /creativedim
+
+permissions:
+  creativedimension.use:
+    description: Allows entering and leaving the creative dimension.
+    default: true
+  creativedimension.bypass:
+    description: Bypasses gamemode enforcement and the command blacklist inside the dimension.
+    default: op

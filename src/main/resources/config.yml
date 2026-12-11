@@ -1,0 +1,46 @@
+# CreativeDimension configuration
+
+world:
+  # Name of the creative world. Do not use your server's default world.
+  name: "creative_world"
+  # Create the world (superflat) if it does not exist yet
+  auto-create: true
+  # Optional vanilla superflat preset. Empty string = vanilla default superflat.
+  flat-preset: ""
+
+# Where to send a player who leaves the dimension without a stored return location
+fallback-return-world: "world"
+
+safety:
+  # Force creative mode on everyone inside the dimension
+  enforce-creative-inside: true
+  # Only allow creative mode inside the dimension (blocks /gamemode creative elsewhere,
+  # unless the player has creativedimension.bypass)
+  restrict-creative-to-dimension: true
+  # Cancel item drops inside the dimension
+  block-item-drops: true
+  # Block ender chest access inside the dimension (ender chests are shared across worlds!)
+  block-ender-chest: true
+  # Cancel nether/end portal use and creation inside the dimension
+  block-portals: true
+  # Clear items dropped on death inside the dimension
+  clear-death-drops: true
+  # Remove all potion effects when leaving the dimension
+  clear-potion-effects-on-exit: true
+  # Commands blocked while inside the dimension (first word, with or without namespace)
+  blocked-commands:
+    - "give"
+    - "item"
+    - "kit"
+
+messages:
+  prefix: "&b[CreativeDim] &r"
+  enter: "&7You entered the &bcreative dimension&7. Your survival inventory is safe."
+  exit: "&7Welcome back! Your inventory has been restored."
+  ender-chest-blocked: "&cEnder chests are disabled in the creative dimension."
+  drop-blocked: "&cYou cannot drop items in the creative dimension."
+  command-blocked: "&cThis command is disabled in the creative dimension."
+  portal-blocked: "&cPortals do not work in the creative dimension. Use &b/cd&c to leave."
+  gamemode-blocked: "&cYour gamemode is managed by the creative dimension."
+  no-permission: "&cYou do not have permission to use this."
+  no-world: "&cThe creative dimension is not loaded."
